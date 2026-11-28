@@ -1,0 +1,19 @@
+{
+  "manifest": 1,
+  "id": "writer",
+  "name": "Writer",
+  "version": "0.1.0",
+  "publisher": "SuperiorSoft LLC",
+  "license": "Apache-2.0",
+  "contract": { "min": 1, "max": 1 },
+  "minOs": "0.1.0",
+  "ui": { "entry": "ui/index.html", "window": { "width": 1100, "height": 760 } },
+  "state": { "schema": 1 },
+  "permissions": ["files.read", "files.write"],
+  "fileTypes": [
+    { "label": "Writer document", "extensions": ["bdoc"], "mime": ["application/vnd.battalionos.bdoc+json"] },
+    { "label": "Markdown", "extensions": ["md", "markdown"], "mime": ["text/markdown"] },
+    { "label": "Text file", "extensions": ["txt"], "mime": ["text/plain"] },
+    { "label": "HTML document", "extensions": ["html", "htm"], "mime": ["text/html"] }
+  ]
+}
