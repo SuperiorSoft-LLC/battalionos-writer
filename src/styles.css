@@ -151,3 +151,12 @@ input, select { background: var(--panel); border: 1px solid var(--border); borde
   .canvas { padding: 0; overflow: visible; }
   .page { border: 0; box-shadow: none; padding: 0; width: auto; zoom: 1 !important; }
 }
+/* FS-REMOTE-4: the "Connect to a file service" form of a page in a plain browser. */
+.connect { margin: 10vh auto 0; padding: 16px; gap: 10px; }
+.connect h2 { padding: 0; }
+.connect p { margin: 0; }
+.connect label { display: flex; flex-direction: column; gap: 4px; }
+.connect label.check { flex-direction: row; align-items: center; }
+.connect input:not([type="checkbox"]) { border: 1px solid var(--border); border-radius: 6px; padding: 4px 8px; background: transparent; }
+.connect .error { overflow-wrap: anywhere; }
+.connect .buttons { display: flex; justify-content: flex-end; gap: 8px; }
