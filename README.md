@@ -140,5 +140,5 @@ scripts/                 package.mjs (pack + minisign), from the template
 CI ([.github/workflows/ci.yml](.github/workflows/ci.yml)) only typechecks, tests and builds. There is no signing or
 release step: a release needs the app's real signing key (`BOS_APP_SIGNING_KEY`), which is added later.
 
-License: Apache-2.0. Third-party: TipTap and ProseMirror (MIT), docx (MIT), marked (MIT), turndown and
+License: MPL-2.0 (`LICENSE`; LICENSE-3, owner decision 2026-12-04). `vendor/` keeps the licence of the copy it vendored (Apache-2.0). Third-party: TipTap and ProseMirror (MIT), docx (MIT), marked (MIT), turndown and
 turndown-plugin-gfm (MIT), React (MIT).

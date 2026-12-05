@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: Apache-2.0
+// SPDX-License-Identifier: MPL-2.0
 // The one client of this page. Under BattalionOS it talks to the OS; in a plain browser (`pnpm dev`) it runs on the
 // package's local backend: an in-memory file tree with a few sample documents, and the store kept in localStorage, unless
 // the person connects to a file service first (FS-REMOTE-4, Connect.tsx: `setBos` swaps the client before App renders).

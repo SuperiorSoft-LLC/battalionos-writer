@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: Apache-2.0
+// SPDX-License-Identifier: MPL-2.0
 // Opening and saving documents through the OS file API (`files.read`, `files.write`), on any root from `bos.fs.roots()`.
 import { ExistsError, NotFoundError, type Bos, type FsApi } from "@battalionos/app-api";
 import type { JSONContent } from "@tiptap/core";

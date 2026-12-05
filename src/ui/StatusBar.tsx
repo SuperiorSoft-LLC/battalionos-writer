@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: Apache-2.0
+// SPDX-License-Identifier: MPL-2.0
 // Word and character count, the format, the zoom.
 import type { Editor } from "@tiptap/react";
 import { useEditorState } from "@tiptap/react";

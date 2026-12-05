@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: Apache-2.0
+// SPDX-License-Identifier: MPL-2.0
 // The pack-and-sign script: a throwaway-signed package verifies; a key from the environment (with and without a password)
 // signs; a wrong password is refused. No real key is ever read: every key here is made in the test.
 import { createHash, createPublicKey, randomBytes, scryptSync, verify } from "node:crypto";
@@ -66,7 +66,7 @@ describe("package.mjs", () => {
     expect(logs.join("\n")).toMatch(/THROWAWAY/);
     const pub = readFileSync(join(d, "out", "public.key"), "utf8").trim();
     for (const [platform, p] of Object.entries(r.feed.platforms) as [string, { url: string; signature: string; sha256: string; size: number }][]) {
-      const bytes = readFileSync(join(d, "out", `writer-0.1.0-${platform}.bosapp`));
+      const bytes = readFileSync(join(d, "out", `writer-0.1.1-${platform}.bosapp`));
       expect(p.size).toBe(bytes.length);
       expect(p.sha256).toBe(createHash("sha256").update(bytes).digest("hex"));
       expect(p.url.startsWith("file:")).toBe(true);
@@ -83,8 +83,8 @@ describe("package.mjs", () => {
       expect(r.trusted).toBe(true);
       const pubLine = Buffer.concat([Buffer.from("Ed"), k.keyId, k.publicKey]).toString("base64");
       expect(r.entry.publicKey).toBe(pubLine);
-      expect(r.feed.platforms["windows-x86_64"].url).toBe("https://example.org/rel/writer-0.1.0-windows-x86_64.bosapp");
-      check(r.feed.platforms["windows-x86_64"].signature, readFileSync(join(d, "out", "writer-0.1.0-windows-x86_64.bosapp")), pubLine);
+      expect(r.feed.platforms["windows-x86_64"].url).toBe("https://example.org/rel/writer-0.1.1-windows-x86_64.bosapp");
+      check(r.feed.platforms["windows-x86_64"].signature, readFileSync(join(d, "out", "writer-0.1.1-windows-x86_64.bosapp")), pubLine);
     }
   });
   it("refuses a wrong or missing password, and a missing build", () => {

@@ -1,5 +1,5 @@
 // @vitest-environment jsdom
-// SPDX-License-Identifier: Apache-2.0
+// SPDX-License-Identifier: MPL-2.0
 // Writer's logic on the app-api's local backend (no OS): open, edit and save round trips for each format, find/replace,
 // the store (recent files, draft), open-with, and the .docx export.
 import { createBos, localTransport, NotFoundError, type Bos } from "@battalionos/app-api";

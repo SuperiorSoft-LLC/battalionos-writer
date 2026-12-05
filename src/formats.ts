@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: Apache-2.0
+// SPDX-License-Identifier: MPL-2.0
 // The file formats Writer opens and saves, as pure functions over text (no OS calls here: see doc.ts).
 //
 //   .bdoc  Writer's own format: UTF-8 JSON {"format": "bdoc", "version": 1, "doc": <the TipTap/ProseMirror document>}.
