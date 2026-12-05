@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: Apache-2.0
+// SPDX-License-Identifier: MPL-2.0
 // Sample files of the local backend (a plain browser, no OS).
 export const SAMPLE_FILES: Record<string, string> = {
   "Documents/Welcome.md":

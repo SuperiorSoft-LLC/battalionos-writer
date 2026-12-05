@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: Apache-2.0
+// SPDX-License-Identifier: MPL-2.0
 // Export to Word (.docx) with the MIT `docx` package: the editor's JSON document walked into Word paragraphs, runs, lists,
 // tables and images. Export only: Writer does not open .docx (see README, follow-ups).
 import type { JSONContent } from "@tiptap/core";

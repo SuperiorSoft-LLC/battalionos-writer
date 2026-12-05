@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: Apache-2.0
+// SPDX-License-Identifier: MPL-2.0
 // Writer: one document at a time. The editor owns the content; this component owns which file it is (ref, format, dirty)
 // and the dialogs. Files go through the OS file API (doc.ts); recent files, the draft and the zoom through the app's store.
 import { ExistsError, NotFoundError } from "@battalionos/app-api";

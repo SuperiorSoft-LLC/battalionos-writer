@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: Apache-2.0
+// SPDX-License-Identifier: MPL-2.0
 // The one modal of the app: a labelled dialog, Escape cancels, focus moves into it and back to where it was.
 import { useEffect, useId, useRef, type ReactNode } from "react";
 
