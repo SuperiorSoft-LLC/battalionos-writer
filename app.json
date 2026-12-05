@@ -2,7 +2,7 @@
   "manifest": 1,
   "id": "writer",
   "name": "Writer",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "publisher": "SuperiorSoft LLC",
   "license": "MPL-2.0",
   "contract": { "min": 1, "max": 1 },
