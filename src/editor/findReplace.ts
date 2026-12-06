@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: MPL-2.0
+// SPDX-License-Identifier: Apache-2.0
 // Find and replace: the matches of a query are highlighted (decorations), one is current; next/previous move it, replace
 // changes the current one, replace all changes every one in a single undo step. Matches stay inside one text block.
 import { Extension } from "@tiptap/core";

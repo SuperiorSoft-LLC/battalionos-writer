@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: MPL-2.0
+// SPDX-License-Identifier: Apache-2.0
 // Open / Save As / Export / Insert image: a file browser over the OS's file roots (`bos.fs.roots()`), or a typed path.
 // The OS's native picker (`files.user`) is not used: it answers device paths outside the OS root, which the file API refuses.
 import type { Bos, FsEntry, FsRoot } from "@battalionos/app-api";

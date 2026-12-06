@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: MPL-2.0
+// SPDX-License-Identifier: Apache-2.0
 // The editor's extensions: one list, used by the page and by the tests. MIT TipTap packages only (no TipTap Pro).
 import type { Extensions } from "@tiptap/core";
 import Image from "@tiptap/extension-image";

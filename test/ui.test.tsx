@@ -1,5 +1,5 @@
 // @vitest-environment jsdom
-// SPDX-License-Identifier: MPL-2.0
+// SPDX-License-Identifier: Apache-2.0
 // The whole page renders on the local backend: menu, toolbar, editor, status bar; typing marks the document unsaved;
 // a file handed over by "Open with" opens. (No pixels: the owner checks the look in the OS.)
 import { act } from "react";

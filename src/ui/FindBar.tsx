@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: MPL-2.0
+// SPDX-License-Identifier: Apache-2.0
 // Find and replace bar. The query lives in the editor's find plugin (one owner); this bar reads it and sends commands.
 import type { Editor } from "@tiptap/react";
 import { useEditorState } from "@tiptap/react";

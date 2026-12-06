@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: MPL-2.0
+// SPDX-License-Identifier: Apache-2.0
 // One readable sentence for any failure, from the app-api's typed errors.
 import {
   BadArgsError,

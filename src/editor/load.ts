@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: MPL-2.0
+// SPDX-License-Identifier: Apache-2.0
 import type { Editor } from "@tiptap/core";
 import { EditorState } from "@tiptap/pm/state";
 import type { Content } from "../formats";

@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: MPL-2.0
+// SPDX-License-Identifier: Apache-2.0
 // FS-REMOTE-4: in a plain browser (`pnpm dev`, no OS frame) the page asks for a file service (bos-fs-service, e.g. the
 // Docker one of tools/fs-service/try-browser.sh in BattalionOS): its url and token. The token stays in memory unless
 // "Remember on this device" is ticked. "Use sample files" keeps the in-memory local backend. Under the OS this shows

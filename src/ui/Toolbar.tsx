@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: MPL-2.0
+// SPDX-License-Identifier: Apache-2.0
 // The formatting toolbar. It reads the editor's state (useEditorState) and only sends commands: no state of its own.
 import type { Editor } from "@tiptap/react";
 import { useEditorState } from "@tiptap/react";

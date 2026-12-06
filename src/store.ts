@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: MPL-2.0
+// SPDX-License-Identifier: Apache-2.0
 // What Writer keeps in its own store (`os_store`, no permission): the recent files, the autosaved draft, the zoom.
 import { TooLargeError, type Bos } from "@battalionos/app-api";
 import type { JSONContent } from "@tiptap/core";

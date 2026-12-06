@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: MPL-2.0
+// SPDX-License-Identifier: Apache-2.0
 // turndown-plugin-gfm ships no types.
 declare module "turndown-plugin-gfm" {
   import type TurndownService from "turndown";
