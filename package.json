@@ -1,7 +1,7 @@
 {
   "name": "battalionos-writer",
   "private": true,
-  "version": "0.1.1",
+  "version": "0.1.2",
   "type": "module",
   "license": "Apache-2.0",
   "description": "Writer: a word processor for BattalionOS (TipTap), an example third-party app built on @battalionos/app-api.",
