@@ -72,7 +72,7 @@ describe("package.mjs", () => {
       expect(p.url.startsWith("file:")).toBe(true);
       check(p.signature, bytes, pub);
     }
-    expect(r.entry).toMatchObject({ id: "writer", publicKey: pub, platforms: ["windows-x86_64", "android-aarch64"] });
+    expect(r.entry).toMatchObject({ id: "writer", publicKey: pub, platforms: ["windows-x86_64", "android-aarch64", "linux-x86_64"] });
   });
   it("signs with the key from the environment, with or without a password", () => {
     for (const password of [undefined, "correct horse"]) {
